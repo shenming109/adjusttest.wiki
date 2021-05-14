@@ -1,1 +1,1 @@
-[详情点击](https://kggl.adj.st/product/26?adj_t=cv90wso&adj_deep_link=cupshe%3A%2F%2Fproduct%2F26&adj_campaign=Cupshe&adj_adgroup=yeahmobi&adj_idfa={aff_sub7}&adj_gps_adid={aff_sub7}&adj_android_id={aff_sub6})
+[详情页点击跳转](https://kggl.adj.st/product/26?adj_t=cv90wso&adj_deep_link=cupshe%3A%2F%2Fproduct%2F26&adj_campaign=Cupshe&adj_adgroup=yeahmobi&adj_idfa={aff_sub7}&adj_gps_adid={aff_sub7}&adj_android_id={aff_sub6})

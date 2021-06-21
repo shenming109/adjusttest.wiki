@@ -10,5 +10,4 @@ Welcome to the adjusttest wiki!
 [branch链接](https://cupshe.app.link/99NgGP184gb)
 
 
-
-[collection](cupshe://collection/329)
+[collection 跳转](cupshe://collection/329)
